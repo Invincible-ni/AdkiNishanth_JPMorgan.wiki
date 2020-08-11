@@ -32,5 +32,7 @@ git config user.email "invinciblenishanth@gmail.com" (replace with your email id
 git commit -m 'CREATE PATCH FILE'<br/>
 git format-patch -1 HEAD<br/>
 
-***PART-2***
+***<p align="center">PART-2</p>***
+
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132354.jpg)
  
