@@ -35,4 +35,5 @@ git format-patch -1 HEAD<br/>
 ***<p align="center">PART-2</p>***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132354.jpg)
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132749.jpg)
  
