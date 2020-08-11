@@ -2,7 +2,7 @@ _Welcome to my wiki !!!_
 
 **Iam NishanthAdki :)**
 
-***Below is my _hand-written_ POST-WORK_REPORT of the entire WORK I've done***
+***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done.***
 
 ***Hope you'll find it intresting...***
 
