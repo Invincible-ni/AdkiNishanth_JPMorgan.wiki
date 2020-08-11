@@ -3,7 +3,7 @@ Welcome to the AdkiNishanth_JPMorgan wiki!
 **Iam NishanthAdki :)**
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_170310.jpg)
-
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165759.jpg)
 ***<p align="center">PART-1</p>***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
