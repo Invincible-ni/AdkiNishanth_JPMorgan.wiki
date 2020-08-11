@@ -11,6 +11,7 @@ _**Hope you will enjoy till the end.**_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124621.jpg)
 <br/>
 **Now all you have to do for generating a _.patch_ file (via local setup/locally in system env) is :**
+
 **-Before you proceed , just configure the Git in your local system:**
 _Hit to the folder using cmd , where your repo is hiding and follow the below commands_
 _Step 1_ :- git config --global user.name "Nishanth" (replace with your name)
