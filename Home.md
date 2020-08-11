@@ -12,7 +12,7 @@ _Welcome to my wiki !!!_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
 
-***_A FEW MOMENTS LATER_***
+***_A FEW MOMENTS LATER....._***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124621.jpg)
 <br/>
@@ -34,6 +34,8 @@ git config user.name "Nishanth" (replace with your name)<br/>
 git config user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
 git commit -m 'CREATE PATCH FILE'<br/>
 git format-patch -1 HEAD<br/>
+
+------------------------------
 
 ***<p align="center">PART-2</p>***
 
