@@ -45,12 +45,25 @@ git format-patch -1 HEAD<br/>
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_133042.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_133339.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_133515.jpg)
- 
 
+------------------------------
+ 
 ***<p align="center">PART-3</p>***
+
+------------------------------
 <br/>
-***_FEW SCREENSHOTS OF OUTPUT_***
+***_FEW SCREENSHOTS OF OUTPUT(after I finished PART-3):_***
+_server.py(Setting the server on PORT:8080)_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165346.jpg)
+_Starting the React_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165759.jpg)
+_React started_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_170310.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_164825.jpg)
+
+------------------------------
+
+***AFTER 3 PARTS , CONFRONTED THIS ON THE SCREEN***
+
+------------------------------
+
