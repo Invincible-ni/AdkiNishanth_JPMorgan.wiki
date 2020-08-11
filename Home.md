@@ -2,6 +2,7 @@ Welcome to the AdkiNishanth_JPMorgan wiki!
 
 **Iam NishanthAdki :)**
 
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_170310.jpg)
 
 ***<p align="center">PART-1</p>***
 
