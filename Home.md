@@ -20,7 +20,8 @@ _step 2_ :- git config --global user.email "invinciblenishanth@gmail.com" (repla
 <br/>
 **After finishing the entire work , to generate the _.patch_ file,**
 
-_Hit to your repo where the file is present , using cmd.In cmd , type the following commands **line-by-line**_<br/>
+_Hit to your repo where the file is present , using cmd._
+**In cmd , type the following commands _line-by-line_**<br/>
 
 git add -A<br/>
 git config user.name "Nishanth" (replace with your name)<br/>
