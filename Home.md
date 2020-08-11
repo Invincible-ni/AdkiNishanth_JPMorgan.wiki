@@ -4,7 +4,7 @@ _Welcome to my wiki !!!_
 
 ***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done.***
 
-***Hope you'll find it intresting...***
+***Hope you'll find it enthralling...***
 
 ***<p align="center">PART-1</p>***
 
