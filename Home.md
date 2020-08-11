@@ -12,16 +12,18 @@ _**Hope you will enjoy till the end.**_
 <br/>
 **Now all you have to do for generating a _.patch_ file (via local setup/locally in system env) is :**
 
-**-Before you proceed , just configure the Git in your local system:**
-_Hit to the folder using cmd , where your repo is hiding and follow the below commands_
-_Step 1_ :- git config --global user.name "Nishanth" (replace with your name)
-_step 2_ :- git config --global user.email "invinciblenishanth@gmail.com" (replace with your email id)
+**-Before you proceed , just configure the Git in your local system:**<br/>
+
+_Hit to the folder using cmd , where your repo is hiding and follow the below commands_<br/>
+_Step 1_ :- git config --global user.name "Nishanth" (replace with your name)<br/>
+_step 2_ :- git config --global user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
 <br/>
 **After finishing the entire work , to generate the _.patch_ file ,
-_Hit to your repo where the file is present , using cmd.In cmd , type the following commands line-by-line_
-git add -A
-git config user.name "Nishanth" (replace with your name)
-git config user.email "invinciblenishanth@gmail.com" (replace with your email id)
-git commit -m 'CREATE PATCH FILE'
-git format-patch -1 HEAD
+
+_Hit to your repo where the file is present , using cmd.In cmd , type the following commands line-by-line_<br/>
+git add -A<br/>
+git config user.name "Nishanth" (replace with your name)<br/>
+git config user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
+git commit -m 'CREATE PATCH FILE'<br/>
+git format-patch -1 HEAD<br/>
  
