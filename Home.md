@@ -8,7 +8,7 @@ _**Hope you will enjoy till the end.**_
 
 <br/>
 
-****PART-1****
+***PART-1***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
