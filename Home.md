@@ -6,7 +6,7 @@ Welcome to the AdkiNishanth_JPMorgan wiki!
 
 _**Hope you will enjoy till the end.**_
 
-<p align="center">***PART-1***</p>
+***<p align="center">PART-1</p>***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
