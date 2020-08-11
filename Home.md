@@ -18,9 +18,10 @@ _Hit to the folder using cmd , where your repo is hiding and follow the below co
 _Step 1_ :- git config --global user.name "Nishanth" (replace with your name)<br/>
 _step 2_ :- git config --global user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
 <br/>
-**After finishing the entire work , to generate the _.patch_ file ,
+**After finishing the entire work , to generate the _.patch_ file,**
 
-_Hit to your repo where the file is present , using cmd.In cmd , type the following commands line-by-line_<br/>
+_Hit to your repo where the file is present , using cmd.In cmd , type the following commands **line-by-line**_<br/>
+
 git add -A<br/>
 git config user.name "Nishanth" (replace with your name)<br/>
 git config user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
