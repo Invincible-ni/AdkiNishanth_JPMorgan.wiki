@@ -1,12 +1,10 @@
+_Welcome to my wiki !!!_
 
 **Iam NishanthAdki :)**
 
-![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_170310.jpg)
-![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165759.jpg)
-![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165346.jpg)
-![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_164825.jpg)
+***Below is my _hand-written_ POST-WORK_REPORT of the entire WORK I've done***
 
-
+***Hope you'll find it intresting...***
 
 ***<p align="center">PART-1</p>***
 
@@ -47,3 +45,7 @@ git format-patch -1 HEAD<br/>
 ***<p align="center">PART-3</p>***
 <br/>
 ***_FEW SCREENSHOTS OF OUTPUT_***
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165346.jpg)
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_165759.jpg)
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_170310.jpg)
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200810_164825.jpg)
