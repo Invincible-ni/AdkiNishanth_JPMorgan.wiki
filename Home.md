@@ -41,6 +41,11 @@ git format-patch -1 HEAD<br/>
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132354.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132749.jpg)
+
+_When I forgot to install perspective module via 'npm install' :_
+![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/My_files/Screenshot%20(2).png)
+_Then I installed the entire ***_npm-modules_***module explicity._
+
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_132908.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_133042.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/2/IMG_20200810_133339.jpg)
