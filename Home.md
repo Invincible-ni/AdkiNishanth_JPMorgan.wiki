@@ -6,8 +6,6 @@ Welcome to the AdkiNishanth_JPMorgan wiki!
 
 _**Hope you will enjoy till the end.**_
 
-<br/>
-
 ***PART-1***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
@@ -33,4 +31,6 @@ git config user.name "Nishanth" (replace with your name)<br/>
 git config user.email "invinciblenishanth@gmail.com" (replace with your email id)<br/>
 git commit -m 'CREATE PATCH FILE'<br/>
 git format-patch -1 HEAD<br/>
+
+***PART-2***
  
