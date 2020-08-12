@@ -8,10 +8,12 @@ _Welcome to my wiki !!!_
 
 ***<p align="center">PART-1</p>***
 
+_Initialising task_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
 ![image]
 (https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
+
 
 ***_A FEW MOMENTS LATER....._***
 
