@@ -58,6 +58,9 @@ _Then I installed the entire ***_npm-modules_*** module explicitly._
 ***<p align="center">PART-3</p>***
 
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_121205.jpg)
+
+_And especially the purpose of the graph is to monitor and determine when a trading opportunity may arise as a result of temporary weakening of a correlation between 2 stock prices._
+
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122039.jpg)
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122137.jpg)
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122358.jpg)
