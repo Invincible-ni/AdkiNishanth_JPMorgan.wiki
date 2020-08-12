@@ -8,7 +8,6 @@ _Welcome to my wiki !!!_
 
 ***<p align="center">PART-1</p>***
 
-_That instance when I started setting up the dev env..._
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
 ![image]
