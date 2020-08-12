@@ -1,8 +1,8 @@
 _Welcome to my wiki !!!_
 
-**Iam NishanthAdki :)**
+**Iam Nishanth Adki :)**
 
-***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done.***
+***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done as a part of virtual engineering***
 
 ***Hope you'll find it enthralling...***
 
@@ -10,9 +10,14 @@ _Welcome to my wiki !!!_
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
-![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
+
+***_Then_***
+![image]
+(https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
 
 ***_A FEW MOMENTS LATER....._***
+
+***_Started thinking to continue this via REPL_***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124621.jpg)
 <br/>
@@ -62,10 +67,16 @@ _Then I installed the entire ***_npm-modules_*** module explicitly._
 _And especially the purpose of the graph is to monitor and determine when a trading opportunity may arise as a result of temporary weakening of a correlation between 2 stock prices._
 
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122039.jpg)
+
+_Then later..._
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122137.jpg)
+
+_Then..._
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122358.jpg)
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122637.jpg)
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122816.jpg)
+
+_Finally,_
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_123059.jpg)
 
 ------------------------------
@@ -90,6 +101,6 @@ _React started_
 
 ***<p align="center">AT THE END</p>***
 
-![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/cert.pdf)
+
 
 ------------------------------
