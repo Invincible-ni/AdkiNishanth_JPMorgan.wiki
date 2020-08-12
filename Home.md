@@ -98,7 +98,7 @@ _AFTER 3 PARTS , CONFRONTED THIS ON THE SCREEN_
 
 ***<p align="center">AT THE END</p>***
 
-***<center><a href="https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/cert.pdf">JPMorgan certificate</a></center>***
+***<a href="https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/cert.pdf">JPMorgan CERTIFICATE</a>***
 
 
 ------------------------------
