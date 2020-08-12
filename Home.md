@@ -12,9 +12,9 @@ _Welcome to my wiki !!!_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
 
-_A FEW MOMENTS LATER....._
+***_A FEW MOMENTS LATER....._***
 
-_Thought to continue via REPL..._
+***_Thought to continue via REPL..._***
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124621.jpg)
 <br/>
