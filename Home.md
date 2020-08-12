@@ -2,7 +2,7 @@ _Welcome to my wiki !!!_
 
 **Iam Nishanth Adki :)**
 
-***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done as a part of virtual engineering***
+***Below is my _hand-written_(STEP-BY-STEP)POST-WORK_REPORT of the entire WORK I've done as a part of virtual engineering.***
 
 ***Hope you'll find it enthralling...***
 
