@@ -57,6 +57,8 @@ _Then I installed the entire ***_npm-modules_*** module explicitly._
  
 ***<p align="center">PART-3</p>***
 
+![Image](IMG_20200812_122039.jpg)
+
 ***_FEW SCREENSHOTS OF OUTPUT(after I finished PART-3):_***
 
 _server.py(Setting the server on PORT:8080)_
