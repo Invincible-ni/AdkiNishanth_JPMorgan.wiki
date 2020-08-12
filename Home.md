@@ -10,9 +10,6 @@ _Welcome to my wiki !!!_
 
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
-
-_Then_
-
 ![image]
 (https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
 
@@ -96,7 +93,7 @@ _React started_
 
 ------------------------------
 
-***AFTER 3 PARTS , CONFRONTED THIS ON THE SCREEN***
+_AFTER 3 PARTS , CONFRONTED THIS ON THE SCREEN_
 
 ------------------------------
 
