@@ -8,17 +8,14 @@ _Welcome to my wiki !!!_
 
 ***<p align="center">PART-1</p>***
 
-_Initialising....._
+_That instance when I started setting up the dev env_
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124346.jpg)
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124335.jpg)
 ![image]
 (https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124439.jpg)
-
-
 ***_A FEW MOMENTS LATER....._***
 
 ***_Started thinking to continue this via REPL._***
-
 ![image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/1/IMG_20200810_124621.jpg)
 <br/>
 **Now all you have to do for generating a _.patch_ file (via local setup/locally in system env) is :**
