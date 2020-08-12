@@ -58,6 +58,7 @@ _Then I installed the entire ***_npm-modules_*** module explicitly._
 ***<p align="center">PART-3</p>***
 
 ![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122039.jpg)
+![Image](https://github.com/Invincible-ni/AdkiNishanth_JPMorgan/blob/master/post_abstract/output/IMG_20200812_122137.jpg)
 
 ***_FEW SCREENSHOTS OF OUTPUT(after I finished PART-3):_***
 
